@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohit Cosmetics | Products</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html"><span class="brand-mark">MC</span><span class="brand-copy"><strong>Mohit Cosmetics</strong><small>Beauty Store</small></span></a>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Shop</a>
+        <a href="category.html">Category</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </div>
+  </header>
+  <main class="section">
+    <div class="container shop-shell">
+      <aside class="filters-card">
+        <p class="eyebrow">Filters</p>
+        <label class="field"><span>Search</span><input id="search" type="search" placeholder="Search products"></label>
+        <label class="field"><span>Category</span><select id="category"><option value="all">All</option><option value="face">Face</option><option value="eye">Eye</option><option value="lips">Lips</option><option value="nail">Nail</option></select></label>
+        <label class="field"><span>Price</span><select id="price"><option value="all">All Prices</option><option value="0-300">Rs. 0 - 300</option><option value="301-500">Rs. 301 - 500</option><option value="501-1000">Rs. 501 - 1000</option></select></label>
+        <label class="field"><span>Sort By</span><select id="sort"><option value="featured">Featured</option><option value="price-low">Price: Low to High</option><option value="price-high">Price: High to Low</option><option value="new">New Arrivals</option></select></label>
+        <div class="tag-row">
+          <button class="tag-chip" type="button" data-tag-filter="bestseller">Best Seller</button>
+          <button class="tag-chip" type="button" data-tag-filter="new">New Arrival</button>
+        </div>
+      </aside>
+      <section>
+        <div class="section-head row-head">
+          <div>
+            <p class="eyebrow">Product listing</p>
+            <h1 class="page-title">All Products</h1>
+          </div>
+          <p class="results-copy"><strong data-results-count>0</strong> items found</p>
+        </div>
+        <div class="product-grid" data-listing-grid></div>
+      </section>
+    </div>
+  </main>
+  <footer class="site-footer"><div class="container footer-grid"><div><strong>Mohit Cosmetics</strong></div><div class="footer-links"><a href="faq.html">FAQ</a><a href="terms.html">Terms</a><a href="privacy.html">Privacy</a></div></div></footer>
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>

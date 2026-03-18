@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mohit Cosmetics | Home</title>
+  <meta name="description" content="Mohit Cosmetics beauty store with best sellers, new arrivals, categories, and product collections.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-row">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">MC</span>
+        <span class="brand-copy">
+          <strong>Mohit Cosmetics</strong>
+          <small>Beauty Store</small>
+        </span>
+      </a>
+      <nav class="site-nav">
+        <a href="index.html">Home</a>
+        <a href="products.html">Shop</a>
+        <a href="category.html">Category</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+        <a href="faq.html">FAQ</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Professional cosmetics storefront</p>
+          <h1>Modern beauty shopping for Mohit Cosmetics.</h1>
+          <p class="lead">
+            Explore face, eye, lips, and nail collections in a clean store layout with best sellers, new arrivals,
+            category pages, and product detail pages.
+          </p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="products.html">Shop All Products</a>
+            <a class="button button-secondary" href="category.html">Browse Categories</a>
+          </div>
+        </div>
+        <div class="hero-card">
+          <p class="eyebrow">Store highlights</p>
+          <ul class="feature-list">
+            <li>Best seller collection</li>
+            <li>New arrival showcase</li>
+            <li>Category and price filters</li>
+            <li>Dedicated product details page</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head">
+          <p class="eyebrow">Shop by category</p>
+          <h2>Beauty collections made easy to browse</h2>
+        </div>
+        <div class="category-grid">
+          <a class="category-card" href="category.html?category=face"><span>Face</span><strong>Base, concealer, blush, powder</strong></a>
+          <a class="category-card" href="category.html?category=eye"><span>Eye</span><strong>Eyeliner, kajal, mascara, palette</strong></a>
+          <a class="category-card" href="category.html?category=lips"><span>Lips</span><strong>Lipstick, gloss, liner, tint</strong></a>
+          <a class="category-card" href="category.html?category=nail"><span>Nail</span><strong>Nail paint, care, top coat</strong></a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section soft-section">
+      <div class="container">
+        <div class="section-head row-head">
+          <div>
+            <p class="eyebrow">Best sellers</p>
+            <h2>Customer favorites</h2>
+          </div>
+          <a class="text-link" href="products.html?tag=bestseller">View all</a>
+        </div>
+        <div class="product-grid" data-product-grid data-limit="4" data-tag="bestseller"></div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-head row-head">
+          <div>
+            <p class="eyebrow">New arrivals</p>
+            <h2>Fresh beauty picks</h2>
+          </div>
+          <a class="text-link" href="products.html?tag=new">View all</a>
+        </div>
+        <div class="product-grid" data-product-grid data-limit="4" data-tag="new"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <strong>Mohit Cosmetics</strong>
+        <p>Beauty collections, best sellers, and new arrivals.</p>
+      </div>
+      <div class="footer-links">
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+        <a href="faq.html">FAQ</a>
+        <a href="terms.html">Terms & Conditions</a>
+        <a href="privacy.html">Privacy Policy</a>
+        <a href="refund.html">Refund / Return Policy</a>
+        <a href="shipping.html">Shipping Policy</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="products.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
